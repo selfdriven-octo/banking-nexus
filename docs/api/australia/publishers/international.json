@@ -1,0 +1,192 @@
+{
+  "name": "banking.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "publisher_type": {
+    "id": "international",
+    "name": "International"
+  },
+  "count": 7,
+  "sources": [
+    {
+      "id": "bis-red-book",
+      "name": "Red Book statistics: payments and market infrastructures",
+      "custodian": "Bank for International Settlements",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.bis.org/statistics/payment_stats.htm",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Comparable figures on cashless payments, cash, cards, terminals and payment systems for 27 jurisdictions, including Australia.",
+      "publisher_type": "international",
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "National",
+      "formats": "CSV, SDMX",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "world-bank-global-findex",
+      "name": "Global Findex Database",
+      "custodian": "World Bank",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.worldbank.org/en/publication/globalfindex/download-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Survey measures of account ownership, digital payments, saving and borrowing, with country tables and individual-level data for Australia.",
+      "publisher_type": "international",
+      "updates": "Every three years",
+      "cadence": "less-often",
+      "grain": "National, with individual-level microdata",
+      "formats": "XLSX, CSV, Stata",
+      "licence": "CC BY (World Bank terms)",
+      "status": null,
+      "note": "The 2025 edition reports surveys run in 2024."
+    },
+    {
+      "id": "imf-financial-access-survey",
+      "name": "Financial Access Survey",
+      "custodian": "International Monetary Fund",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://data.imf.org/en/datasets/IMF.STA:FAS",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Counts reported by regulators: branches, ATMs, deposit and loan accounts, and mobile and internet banking, set against population.",
+      "publisher_type": "international",
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "National",
+      "formats": "Portal download, SDMX API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The round with data to 2025 was released on 30 October 2026."
+    },
+    {
+      "id": "gleif-lei",
+      "name": "Global LEI Index",
+      "custodian": "Global Legal Entity Identifier Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://www.gleif.org/en/lei-data/gleif-api",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Legal Entity Identifiers for companies worldwide, with legal names, addresses, parent relationships and mappings to BIC and ISIN codes.",
+      "publisher_type": "international",
+      "updates": "Three times a day",
+      "cadence": "monthly-or-faster",
+      "grain": "Per legal entity",
+      "formats": "JSON, CSV, XML",
+      "licence": "CC0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "iso-20022-catalogue",
+      "name": "ISO 20022 message catalogue",
+      "custodian": "ISO 20022 Registration Authority",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://www.iso20022.org/iso-20022-message-definitions",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Definitions and schemas for the financial message standard that the New Payments Platform and Australian high-value payments are built on.",
+      "publisher_type": "international",
+      "updates": "As messages are revised",
+      "cadence": "annual",
+      "grain": "Per message and element",
+      "formats": "XSD, PDF",
+      "licence": "Free access; see publisher terms",
+      "status": null,
+      "note": "The catalogue is global. How an Australian system uses each message is set in that system's own guidelines."
+    },
+    {
+      "id": "swift-bic-directory",
+      "name": "BIC directory (SwiftRef)",
+      "custodian": "Swift",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://www.swift.com/products/swiftref",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-29",
+      "description": "Business Identifier Codes for banks worldwide, the address used on cross-border payments.",
+      "publisher_type": "international",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "grain": "Per institution and branch",
+      "formats": "Licensed files, online search",
+      "licence": "Commercial licence",
+      "status": "not-open",
+      "note": "The reference data is a paid product. GLEIF publishes an open mapping from BIC to LEI."
+    },
+    {
+      "id": "bis-data-portal",
+      "name": "BIS Data Portal",
+      "custodian": "Bank for International Settlements",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://data.bis.org/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "International banking, credit, debt securities, policy rate and exchange rate statistics, with Australia as a reporting country.",
+      "publisher_type": "international",
+      "updates": "Daily to annual, by dataset",
+      "cadence": "monthly-or-faster",
+      "grain": "National",
+      "formats": "CSV, SDMX",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    }
+  ]
+}

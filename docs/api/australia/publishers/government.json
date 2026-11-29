@@ -1,0 +1,314 @@
+{
+  "name": "banking.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "publisher_type": {
+    "id": "government",
+    "name": "Government"
+  },
+  "count": 12,
+  "sources": [
+    {
+      "id": "cds-standards",
+      "name": "Consumer Data Standards",
+      "custodian": "Data Standards Body",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The technical rules every data holder and recipient must follow: endpoints, payloads, security profile and consumer experience, with OpenAPI files for the banking, register and common APIs.",
+      "publisher_type": "government",
+      "updates": "Several versions a year",
+      "cadence": "quarterly",
+      "grain": "Per endpoint and field",
+      "formats": "HTML, OpenAPI (JSON, YAML)",
+      "licence": "MIT",
+      "status": null,
+      "note": "Earlier versions stay online, so a build can pin the version it was written against."
+    },
+    {
+      "id": "dsb-product-comparator",
+      "name": "Product Comparator demo",
+      "custodian": "Data Standards Body",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://github.com/ConsumerDataStandardsAustralia/product-comparator-demo",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A proof of concept that reads data holder brands from the register and calls their product, status and outage APIs. Working reference code for the public endpoints.",
+      "publisher_type": "government",
+      "updates": "Occasional",
+      "cadence": "less-often",
+      "grain": "Per product",
+      "formats": "Source code, web app",
+      "licence": "See repository",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "cdr-rules",
+      "name": "Consumer Data Right Rules",
+      "custodian": "Federal Register of Legislation",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://www.legislation.gov.au/F2020L00094/latest/text",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The legal instrument that says which data must be shared, who must share it, who may receive it and what consent requires.",
+      "publisher_type": "government",
+      "updates": "As amended",
+      "cadence": "less-often",
+      "grain": "Per rule",
+      "formats": "HTML, PDF",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The largest non-bank lenders began sharing consumer data on 9 November 2026. The next tier follows from 10 May 2027."
+    },
+    {
+      "id": "treasury-cdr",
+      "name": "Consumer Data Right: policy and reviews",
+      "custodian": "The Treasury",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://treasury.gov.au/policy-topics/economy/consumer-data-right",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Treasury's hub for Consumer Data Right legislation, reviews and consultations, including the statutory review, the compliance costs review and the assessment that brought in non-bank lending.",
+      "publisher_type": "government",
+      "updates": "Irregular",
+      "cadence": "less-often",
+      "grain": "National",
+      "formats": "PDF, DOCX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "abs-household-spending",
+      "name": "Monthly Household Spending Indicator",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/latest-release",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Household spending by category and state, built from card transaction data supplied by banks, supermarket scanner data and new vehicle sales.",
+      "publisher_type": "government",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "State and territory, by spending category",
+      "formats": "XLSX, SDMX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The official series closest to raw bank transactions. It replaced Retail Trade, which ended in July 2025. Cash, BPAY and direct transfers are not captured."
+    },
+    {
+      "id": "abs-lending-indicators",
+      "name": "Lending Indicators",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://www.abs.gov.au/statistics/economy/finance/lending-indicators/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "New loan commitments for housing, personal and business finance: number, value and average loan size.",
+      "publisher_type": "government",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "State and territory",
+      "formats": "XLSX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "Monthly until September 2024, quarterly since the December quarter 2024."
+    },
+    {
+      "id": "abs-personal-fraud",
+      "name": "Personal Fraud",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "conduct",
+      "url": "https://www.abs.gov.au/statistics/people/crime-and-justice/personal-fraud/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Survey estimates of how many people experienced card fraud, scams and identity theft, and what they lost.",
+      "publisher_type": "government",
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "National, by demographic group",
+      "formats": "XLSX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "Results for 2024–25 were released on 12 March 2026."
+    },
+    {
+      "id": "dfat-consolidated-list",
+      "name": "Consolidated List of sanctions",
+      "custodian": "Department of Foreign Affairs and Trade",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "conduct",
+      "url": "https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every person, entity and vessel subject to Australian sanctions, with aliases, dates and places of birth and the sanctions framework that applies. The list that payments and customers are screened against.",
+      "publisher_type": "government",
+      "updates": "As listings change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per listed person, entity or vessel",
+      "formats": "XLSX",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Restructured in November 2025, with each alias marked strong or weak."
+    },
+    {
+      "id": "abr-abn-lookup",
+      "name": "ABN Lookup web services",
+      "custodian": "Australian Business Register",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://abr.business.gov.au/Tools/WebServices",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SOAP"
+      ],
+      "key_required": true,
+      "checked": "2026-11-29",
+      "description": "Look up any business by ABN, ACN or name and get its public register details. Refreshed hourly.",
+      "publisher_type": "government",
+      "updates": "Hourly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per business",
+      "formats": "XML",
+      "licence": "CC BY 3.0 AU",
+      "status": null,
+      "note": "Free, but each caller needs a registration GUID."
+    },
+    {
+      "id": "abr-abn-bulk-extract",
+      "name": "ABN Bulk Extract",
+      "custodian": "Australian Business Register",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://data.gov.au/data/dataset/abn-bulk-extract",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The public part of the whole business register, as two zipped sets of XML files.",
+      "publisher_type": "government",
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per business",
+      "formats": "XML (zipped)",
+      "licence": "CC BY 3.0 AU",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "abs-data-api",
+      "name": "ABS Data API and Data Explorer",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis/data-api-user-guide",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Machine-to-machine access to ABS statistics in SDMX, returned as XML, JSON or CSV, with a browser for the same data. A separate Indicator API for headline figures needs a key on request.",
+      "publisher_type": "government",
+      "updates": "With each release",
+      "cadence": "monthly-or-faster",
+      "grain": "Varies by dataflow",
+      "formats": "SDMX-ML, JSON, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "Not every table published as a spreadsheet is in the API."
+    },
+    {
+      "id": "data-gov-au",
+      "name": "data.gov.au",
+      "custodian": "Australian Government",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://data.gov.au",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The national open data catalogue. It hosts the ASIC licence registers and the ABN bulk extract listed here, and its API can query them.",
+      "publisher_type": "government",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "grain": "Varies by dataset",
+      "formats": "CKAN catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    }
+  ]
+}

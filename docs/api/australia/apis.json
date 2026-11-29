@@ -1,0 +1,486 @@
+{
+  "name": "banking.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "description": "Sources that expose a machine API.",
+  "count": 18,
+  "sources": [
+    {
+      "id": "cdr-register-api",
+      "name": "CDR Register public APIs",
+      "custodian": "Australian Competition and Consumer Commission",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://www.cdr.gov.au/for-providers/how-find-data-holders-product-data-request-service",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Lists every data holder brand with its public base address, and every accredited data recipient with its status. These endpoints need no authentication.",
+      "publisher_type": "regulator",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "grain": "Per brand and software product",
+      "formats": "JSON",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Requests must carry the x-v version header. The summary endpoint is api.cdr.gov.au/cdr-register/v1/all/data-holders/brands/summary."
+    },
+    {
+      "id": "cdr-product-data",
+      "name": "Product reference data APIs",
+      "custodian": "CDR data holders",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/#get-products",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every data holder publishes its products, rates, fees, features and eligibility at an unauthenticated address. Non-bank lenders joined on 13 July 2026.",
+      "publisher_type": "provider",
+      "updates": "As products change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per product",
+      "formats": "JSON",
+      "licence": "Per data holder",
+      "status": null,
+      "note": "There is no combined file. Read each holder's base address from the register, then call it. The link is to the specification."
+    },
+    {
+      "id": "abs-household-spending",
+      "name": "Monthly Household Spending Indicator",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/latest-release",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Household spending by category and state, built from card transaction data supplied by banks, supermarket scanner data and new vehicle sales.",
+      "publisher_type": "government",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "State and territory, by spending category",
+      "formats": "XLSX, SDMX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The official series closest to raw bank transactions. It replaced Retail Trade, which ended in July 2025. Cash, BPAY and direct transfers are not captured."
+    },
+    {
+      "id": "bis-red-book",
+      "name": "Red Book statistics: payments and market infrastructures",
+      "custodian": "Bank for International Settlements",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.bis.org/statistics/payment_stats.htm",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Comparable figures on cashless payments, cash, cards, terminals and payment systems for 27 jurisdictions, including Australia.",
+      "publisher_type": "international",
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "National",
+      "formats": "CSV, SDMX",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "commbank-product-api",
+      "name": "CommBank product API",
+      "custodian": "Commonwealth Bank of Australia",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://www.commbank.com.au/developer/Documentation/specification/Products",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "CommBank's public product endpoint: deposit, card and loan products with their rates, fees, features and eligibility.",
+      "publisher_type": "provider",
+      "updates": "As products change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per product",
+      "formats": "JSON, with a Swagger specification",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The link is to CommBank's own specification of the endpoint. Base address: api.commbank.com.au/public/cds-au/v1/banking."
+    },
+    {
+      "id": "westpac-product-api",
+      "name": "Westpac Open Banking Product API",
+      "custodian": "Westpac Banking Corporation",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://www.westpac.com.au/about-westpac/innovation/open-banking/product-api/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Products that Westpac offers to the market, with features, rates, fees and conditions. The same address serves the other Westpac Group brands.",
+      "publisher_type": "provider",
+      "updates": "As products change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per product",
+      "formats": "JSON",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Base address: digital-api.westpac.com.au/cds-au/v1/banking."
+    },
+    {
+      "id": "anz-product-api",
+      "name": "ANZ product APIs",
+      "custodian": "Australia and New Zealand Banking Group",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://www.anz.com.au/support/legal/anz-apis/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "ANZ products offered openly to the market, as a list and as detail for one product. Public, with no authentication.",
+      "publisher_type": "provider",
+      "updates": "As products change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per product",
+      "formats": "JSON",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Base address: api.anz/cds-au/v1/banking."
+    },
+    {
+      "id": "nab-product-api",
+      "name": "NAB Open Banking product APIs",
+      "custodian": "National Australia Bank",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://developer.nab.com.au/ourapis",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "NAB's developer portal, which documents its open banking product APIs alongside the consumer data APIs that need accreditation.",
+      "publisher_type": "provider",
+      "updates": "As products change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per product",
+      "formats": "JSON",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Read NAB's current base address from the CDR Register."
+    },
+    {
+      "id": "asic-afs-licensees",
+      "name": "AFS licensee dataset",
+      "custodian": "Australian Securities and Investments Commission",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://data.gov.au/data/dataset/asic-afs-licensee",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every Australian financial services licensee with its licence number, status, dates and conditions.",
+      "publisher_type": "regulator",
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per licensee",
+      "formats": "CSV, TSV, XLSX",
+      "licence": "CC BY 3.0 AU",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "asic-credit-licensees",
+      "name": "Credit licensee dataset",
+      "custodian": "Australian Securities and Investments Commission",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://data.gov.au/data/dataset/asic-credit-licensee",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every credit licensee with its licence number, status, dates and authorisations. A companion dataset lists credit representatives.",
+      "publisher_type": "regulator",
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per licensee",
+      "formats": "CSV",
+      "licence": "CC BY 3.0 AU",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "imf-financial-access-survey",
+      "name": "Financial Access Survey",
+      "custodian": "International Monetary Fund",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://data.imf.org/en/datasets/IMF.STA:FAS",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Counts reported by regulators: branches, ATMs, deposit and loan accounts, and mobile and internet banking, set against population.",
+      "publisher_type": "international",
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "National",
+      "formats": "Portal download, SDMX API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The round with data to 2025 was released on 30 October 2026."
+    },
+    {
+      "id": "asic-banned-disqualified",
+      "name": "Banned and disqualified persons dataset",
+      "custodian": "Australian Securities and Investments Commission",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "conduct",
+      "url": "https://data.gov.au/data/dataset/asic-banned-disqualified-per",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "People banned from financial services or credit, or disqualified from managing companies, with the type and dates of each ban. A companion dataset covers organisations.",
+      "publisher_type": "regulator",
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per person",
+      "formats": "CSV, TSV, XLSX",
+      "licence": "CC BY 3.0 AU",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "auspaynet-bsb-directory",
+      "name": "BSB directory",
+      "custodian": "Australian Payments Network",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://auspaynet.com.au/BSBLinks",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-29",
+      "description": "Every Bank-State-Branch number with its institution, branch and address. The way to read the first six digits of an Australian account.",
+      "publisher_type": "industry",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per BSB",
+      "formats": "CSV, TXT, XLS",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "File addresses changed on 1 December 2025 and are now permanent. The files need no key. The search API needs registration."
+    },
+    {
+      "id": "abr-abn-lookup",
+      "name": "ABN Lookup web services",
+      "custodian": "Australian Business Register",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://abr.business.gov.au/Tools/WebServices",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SOAP"
+      ],
+      "key_required": true,
+      "checked": "2026-11-29",
+      "description": "Look up any business by ABN, ACN or name and get its public register details. Refreshed hourly.",
+      "publisher_type": "government",
+      "updates": "Hourly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per business",
+      "formats": "XML",
+      "licence": "CC BY 3.0 AU",
+      "status": null,
+      "note": "Free, but each caller needs a registration GUID."
+    },
+    {
+      "id": "gleif-lei",
+      "name": "Global LEI Index",
+      "custodian": "Global Legal Entity Identifier Foundation",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://www.gleif.org/en/lei-data/gleif-api",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Legal Entity Identifiers for companies worldwide, with legal names, addresses, parent relationships and mappings to BIC and ISIN codes.",
+      "publisher_type": "international",
+      "updates": "Three times a day",
+      "cadence": "monthly-or-faster",
+      "grain": "Per legal entity",
+      "formats": "JSON, CSV, XML",
+      "licence": "CC0",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "abs-data-api",
+      "name": "ABS Data API and Data Explorer",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://www.abs.gov.au/about/data-services/application-programming-interfaces-apis/data-api-user-guide",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Machine-to-machine access to ABS statistics in SDMX, returned as XML, JSON or CSV, with a browser for the same data. A separate Indicator API for headline figures needs a key on request.",
+      "publisher_type": "government",
+      "updates": "With each release",
+      "cadence": "monthly-or-faster",
+      "grain": "Varies by dataflow",
+      "formats": "SDMX-ML, JSON, CSV",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "Not every table published as a spreadsheet is in the API."
+    },
+    {
+      "id": "data-gov-au",
+      "name": "data.gov.au",
+      "custodian": "Australian Government",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://data.gov.au",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The national open data catalogue. It hosts the ASIC licence registers and the ABN bulk extract listed here, and its API can query them.",
+      "publisher_type": "government",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "grain": "Varies by dataset",
+      "formats": "CKAN catalogue",
+      "licence": "Per dataset",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "bis-data-portal",
+      "name": "BIS Data Portal",
+      "custodian": "Bank for International Settlements",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://data.bis.org/",
+      "access": [
+        "Portal",
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "International banking, credit, debt securities, policy rate and exchange rate statistics, with Australia as a reporting country.",
+      "publisher_type": "international",
+      "updates": "Daily to annual, by dataset",
+      "cadence": "monthly-or-faster",
+      "grain": "National",
+      "formats": "CSV, SDMX",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    }
+  ]
+}

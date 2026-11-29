@@ -1,0 +1,284 @@
+{
+  "name": "banking.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "domain": {
+    "id": "open-banking",
+    "title": "Open banking"
+  },
+  "count": 11,
+  "sources": [
+    {
+      "id": "cds-standards",
+      "name": "Consumer Data Standards",
+      "custodian": "Data Standards Body",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/",
+      "access": [
+        "Download"
+      ],
+      "standards": [
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The technical rules every data holder and recipient must follow: endpoints, payloads, security profile and consumer experience, with OpenAPI files for the banking, register and common APIs.",
+      "publisher_type": "government",
+      "updates": "Several versions a year",
+      "cadence": "quarterly",
+      "grain": "Per endpoint and field",
+      "formats": "HTML, OpenAPI (JSON, YAML)",
+      "licence": "MIT",
+      "status": null,
+      "note": "Earlier versions stay online, so a build can pin the version it was written against."
+    },
+    {
+      "id": "cdr-register-api",
+      "name": "CDR Register public APIs",
+      "custodian": "Australian Competition and Consumer Commission",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://www.cdr.gov.au/for-providers/how-find-data-holders-product-data-request-service",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Lists every data holder brand with its public base address, and every accredited data recipient with its status. These endpoints need no authentication.",
+      "publisher_type": "regulator",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "grain": "Per brand and software product",
+      "formats": "JSON",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Requests must carry the x-v version header. The summary endpoint is api.cdr.gov.au/cdr-register/v1/all/data-holders/brands/summary."
+    },
+    {
+      "id": "cdr-find-a-provider",
+      "name": "Find a provider",
+      "custodian": "Australian Competition and Consumer Commission",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://www.cdr.gov.au/find-a-provider",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The public face of the register: accredited data recipients, their representatives and software products, and data holder brands, each with its current status.",
+      "publisher_type": "regulator",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "grain": "Per provider",
+      "formats": "Web pages",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "cdr-performance",
+      "name": "CDR performance dashboard",
+      "custodian": "Australian Competition and Consumer Commission",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://www.cdr.gov.au/performance",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "API availability, response times and call volumes for each active banking and energy data holder.",
+      "publisher_type": "regulator",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "grain": "Per data holder brand",
+      "formats": "Dashboard",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Built from the metrics each holder reports to the ACCC under the standards."
+    },
+    {
+      "id": "cdr-product-data",
+      "name": "Product reference data APIs",
+      "custodian": "CDR data holders",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/#get-products",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every data holder publishes its products, rates, fees, features and eligibility at an unauthenticated address. Non-bank lenders joined on 13 July 2026.",
+      "publisher_type": "provider",
+      "updates": "As products change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per product",
+      "formats": "JSON",
+      "licence": "Per data holder",
+      "status": null,
+      "note": "There is no combined file. Read each holder's base address from the register, then call it. The link is to the specification."
+    },
+    {
+      "id": "cdr-mock-solutions",
+      "name": "CDR mock solutions and sandbox",
+      "custodian": "Australian Competition and Consumer Commission",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://www.cdr.gov.au/for-providers/participant-tooling",
+      "access": [
+        "Download",
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Open-source mock register, data holder and data recipient with seed data, as source code on GitHub and images on Docker Hub. A hosted sandbox needs sign-up.",
+      "publisher_type": "regulator",
+      "updates": "A few releases a year",
+      "cadence": "quarterly",
+      "grain": "Synthetic customers, accounts and transactions",
+      "formats": "Source code, Docker images",
+      "licence": "See repository",
+      "status": null,
+      "note": "The customers and transactions are invented. This is the nearest thing to open transaction data in the regime."
+    },
+    {
+      "id": "dsb-product-comparator",
+      "name": "Product Comparator demo",
+      "custodian": "Data Standards Body",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://github.com/ConsumerDataStandardsAustralia/product-comparator-demo",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A proof of concept that reads data holder brands from the register and calls their product, status and outage APIs. Working reference code for the public endpoints.",
+      "publisher_type": "government",
+      "updates": "Occasional",
+      "cadence": "less-often",
+      "grain": "Per product",
+      "formats": "Source code, web app",
+      "licence": "See repository",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "cdr-rules",
+      "name": "Consumer Data Right Rules",
+      "custodian": "Federal Register of Legislation",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://www.legislation.gov.au/F2020L00094/latest/text",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The legal instrument that says which data must be shared, who must share it, who may receive it and what consent requires.",
+      "publisher_type": "government",
+      "updates": "As amended",
+      "cadence": "less-often",
+      "grain": "Per rule",
+      "formats": "HTML, PDF",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The largest non-bank lenders began sharing consumer data on 9 November 2026. The next tier follows from 10 May 2027."
+    },
+    {
+      "id": "cdr-rectification-schedule",
+      "name": "Rectification schedule: data holder gaps",
+      "custodian": "Australian Competition and Consumer Commission",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://www.cdr.gov.au/for-providers/rectification-schedules/rectification-schedule-active-data-holders-gaps",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Known gaps between what each active data holder is obliged to share and what its APIs deliver.",
+      "publisher_type": "regulator",
+      "updates": "As gaps are reported and fixed",
+      "cadence": "monthly-or-faster",
+      "grain": "Per data holder",
+      "formats": "Web pages",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "cdr-exemptions-register",
+      "name": "CDR exemptions register",
+      "custodian": "Australian Competition and Consumer Commission",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://www.accc.gov.au/public-registers/consumer-data-right-exemptions-register",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every exemption the ACCC has granted from Consumer Data Right obligations, by firm, with its terms and conditions.",
+      "publisher_type": "regulator",
+      "updates": "As exemptions are granted",
+      "cadence": "less-often",
+      "grain": "Per exemption",
+      "formats": "Web pages, PDF",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "treasury-cdr",
+      "name": "Consumer Data Right: policy and reviews",
+      "custodian": "The Treasury",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://treasury.gov.au/policy-topics/economy/consumer-data-right",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Treasury's hub for Consumer Data Right legislation, reviews and consultations, including the statutory review, the compliance costs review and the assessment that brought in non-bank lending.",
+      "publisher_type": "government",
+      "updates": "Irregular",
+      "cadence": "less-often",
+      "grain": "National",
+      "formats": "PDF, DOCX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": null
+    }
+  ]
+}

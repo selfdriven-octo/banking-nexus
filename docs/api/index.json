@@ -1,0 +1,103 @@
+{
+  "name": "banking.nexus",
+  "tagline": "A Nexus for Intelligent Banking",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "description": "Read-only JSON index of open data sources on banking, payments and open banking. Static files; no key, no rate limit beyond GitHub Pages.",
+  "editions": [
+    {
+      "id": "australia",
+      "name": "Australia",
+      "count": 64,
+      "page": "https://banking.nexus/australia/",
+      "sources": "https://banking.nexus/api/australia/sources.json",
+      "apis": "https://banking.nexus/api/australia/apis.json",
+      "publisher_types": [
+        {
+          "id": "central-bank",
+          "name": "Central bank",
+          "url": "https://banking.nexus/api/australia/publishers/central-bank.json"
+        },
+        {
+          "id": "regulator",
+          "name": "Regulators",
+          "url": "https://banking.nexus/api/australia/publishers/regulator.json"
+        },
+        {
+          "id": "government",
+          "name": "Government",
+          "url": "https://banking.nexus/api/australia/publishers/government.json"
+        },
+        {
+          "id": "industry",
+          "name": "Industry bodies",
+          "url": "https://banking.nexus/api/australia/publishers/industry.json"
+        },
+        {
+          "id": "provider",
+          "name": "Providers",
+          "url": "https://banking.nexus/api/australia/publishers/provider.json"
+        },
+        {
+          "id": "international",
+          "name": "International",
+          "url": "https://banking.nexus/api/australia/publishers/international.json"
+        }
+      ],
+      "domains": [
+        {
+          "id": "open-banking",
+          "name": "Open banking",
+          "url": "https://banking.nexus/api/australia/domains/open-banking.json"
+        },
+        {
+          "id": "payments",
+          "name": "Payments & transactions",
+          "url": "https://banking.nexus/api/australia/domains/payments.json"
+        },
+        {
+          "id": "rates",
+          "name": "Rates & products",
+          "url": "https://banking.nexus/api/australia/domains/rates.json"
+        },
+        {
+          "id": "banks",
+          "name": "Banks & balance sheets",
+          "url": "https://banking.nexus/api/australia/domains/banks.json"
+        },
+        {
+          "id": "conduct",
+          "name": "Conduct & crime",
+          "url": "https://banking.nexus/api/australia/domains/conduct.json"
+        },
+        {
+          "id": "identifiers",
+          "name": "Identifiers & platforms",
+          "url": "https://banking.nexus/api/australia/domains/identifiers.json"
+        }
+      ]
+    }
+  ],
+  "record_fields": {
+    "id": "stable slug",
+    "name": "source name",
+    "custodian": "publisher responsible for the source",
+    "jurisdiction": "national|international; international marks cross-border bodies whose data covers the edition's country",
+    "located_in": "always null in this edition; kept so records match government.nexus and housing.nexus",
+    "domain": "one of the six domain ids",
+    "url": "publisher's own address",
+    "access": "Portal|API|Download|Dashboard|Report|Registered",
+    "standards": "e.g. CDS (Consumer Data Standards), SDMX, CKAN, SOAP, OpenAPI",
+    "key_required": "true if a key, licence or registration is needed, false if not, null where it depends on the route or the publisher does not say",
+    "checked": "ISO date the source was last confirmed against the publisher, null if unchecked",
+    "description": "one or two sentence summary",
+    "publisher_type": "central-bank|regulator|government|industry|provider|international",
+    "updates": "how often the publisher updates it, in words",
+    "cadence": "monthly-or-faster|quarterly|annual|less-often",
+    "grain": "finest breakdown offered, such as per institution, per product or national",
+    "formats": "file formats or interface",
+    "licence": "licence as the publisher states it, or a pointer to its terms",
+    "status": "null if current, else stale|ended|not-open",
+    "note": "a caveat worth knowing, or null"
+  }
+}

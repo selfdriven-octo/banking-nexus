@@ -1,0 +1,215 @@
+{
+  "name": "banking.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "publisher_type": {
+    "id": "provider",
+    "name": "Providers"
+  },
+  "count": 8,
+  "sources": [
+    {
+      "id": "cdr-product-data",
+      "name": "Product reference data APIs",
+      "custodian": "CDR data holders",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "open-banking",
+      "url": "https://consumerdatastandardsaustralia.github.io/standards/#get-products",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every data holder publishes its products, rates, fees, features and eligibility at an unauthenticated address. Non-bank lenders joined on 13 July 2026.",
+      "publisher_type": "provider",
+      "updates": "As products change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per product",
+      "formats": "JSON",
+      "licence": "Per data holder",
+      "status": null,
+      "note": "There is no combined file. Read each holder's base address from the register, then call it. The link is to the specification."
+    },
+    {
+      "id": "card-fee-disclosures",
+      "name": "Card fee disclosures by networks and acquirers",
+      "custodian": "Card networks and large acquirers",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.rba.gov.au/payments-and-infrastructure/review-of-retail-payments-regulation/2026-03/conclusions-paper/transparency-of-wholesale-fees.html",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Designated card networks must publish their aggregate interchange and scheme fees each quarter. Acquirers that process more than $10 billion a year must publish merchant service fees by card type and merchant size.",
+      "publisher_type": "provider",
+      "updates": "Quarterly, from October 2026",
+      "cadence": "quarterly",
+      "grain": "Per network and per acquirer",
+      "formats": "Set by each publisher",
+      "licence": "Per publisher",
+      "status": null,
+      "note": "First publications were due by 30 October 2026 for the September quarter. Each firm publishes on its own site and there is no combined file. The link is to the RBA's statement of the requirement."
+    },
+    {
+      "id": "commbank-household-spending-insights",
+      "name": "CommBank Household Spending Insights",
+      "custodian": "Commonwealth Bank of Australia",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.commbank.com.au/hsi",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A monthly spending index across 12 categories, built from the de-identified payments of about 7 million customers.",
+      "publisher_type": "provider",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "National and state, by spending category",
+      "formats": "Report (PDF)",
+      "licence": "Not open-licensed",
+      "status": "not-open",
+      "note": "Shows what a bank can see in its own transactions. The index is published as a report and the underlying data is not released."
+    },
+    {
+      "id": "commbank-product-api",
+      "name": "CommBank product API",
+      "custodian": "Commonwealth Bank of Australia",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://www.commbank.com.au/developer/Documentation/specification/Products",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "CommBank's public product endpoint: deposit, card and loan products with their rates, fees, features and eligibility.",
+      "publisher_type": "provider",
+      "updates": "As products change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per product",
+      "formats": "JSON, with a Swagger specification",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The link is to CommBank's own specification of the endpoint. Base address: api.commbank.com.au/public/cds-au/v1/banking."
+    },
+    {
+      "id": "westpac-product-api",
+      "name": "Westpac Open Banking Product API",
+      "custodian": "Westpac Banking Corporation",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://www.westpac.com.au/about-westpac/innovation/open-banking/product-api/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Products that Westpac offers to the market, with features, rates, fees and conditions. The same address serves the other Westpac Group brands.",
+      "publisher_type": "provider",
+      "updates": "As products change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per product",
+      "formats": "JSON",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Base address: digital-api.westpac.com.au/cds-au/v1/banking."
+    },
+    {
+      "id": "anz-product-api",
+      "name": "ANZ product APIs",
+      "custodian": "Australia and New Zealand Banking Group",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://www.anz.com.au/support/legal/anz-apis/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "ANZ products offered openly to the market, as a list and as detail for one product. Public, with no authentication.",
+      "publisher_type": "provider",
+      "updates": "As products change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per product",
+      "formats": "JSON",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Base address: api.anz/cds-au/v1/banking."
+    },
+    {
+      "id": "nab-product-api",
+      "name": "NAB Open Banking product APIs",
+      "custodian": "National Australia Bank",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://developer.nab.com.au/ourapis",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "NAB's developer portal, which documents its open banking product APIs alongside the consumer data APIs that need accreditation.",
+      "publisher_type": "provider",
+      "updates": "As products change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per product",
+      "formats": "JSON",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Read NAB's current base address from the CDR Register."
+    },
+    {
+      "id": "asx-bbsw",
+      "name": "BBSW benchmark rates",
+      "custodian": "ASX Benchmarks",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://www.asx.com.au/content/asx/home/connectivity-and-data/information-services/benchmarks/benchmark-data.html",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-29",
+      "description": "The bank bill swap rate, a reference rate for Australian floating-rate loans and securities.",
+      "publisher_type": "provider",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "grain": "Per tenor",
+      "formats": "Licensed data feed",
+      "licence": "Commercial licence",
+      "status": "not-open",
+      "note": "Administered under an ASIC benchmark administrator licence. Using the rates needs a licence from ASX."
+    }
+  ]
+}

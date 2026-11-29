@@ -1,0 +1,182 @@
+{
+  "name": "banking.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "publisher_type": {
+    "id": "industry",
+    "name": "Industry bodies"
+  },
+  "count": 7,
+  "sources": [
+    {
+      "id": "auspaynet-device-statistics",
+      "name": "Device statistics",
+      "custodian": "Australian Payments Network",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.auspaynet.com.au/resources/device-statistics",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Counts of ATMs and point-of-sale terminals in Australia.",
+      "publisher_type": "industry",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "National",
+      "formats": "Web tables",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Shown by quarter, with no file to download."
+    },
+    {
+      "id": "ap-plus-roadmap",
+      "name": "AP+ roadmap and NPP updates",
+      "custodian": "Australian Payments Plus",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.auspayplus.com.au/ap-roadmap",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Plans and headline figures for the New Payments Platform, PayID, PayTo and Confirmation of Payee, from the company that runs them.",
+      "publisher_type": "industry",
+      "updates": "Roadmap revised about yearly",
+      "cadence": "annual",
+      "grain": "National",
+      "formats": "Web pages, PDF",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "AP+ publishes no regular dataset. Monthly NPP counts and values are in the RBA's Table C6.1."
+    },
+    {
+      "id": "afca-datacube",
+      "name": "AFCA Datacube",
+      "custodian": "Australian Financial Complaints Authority",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "conduct",
+      "url": "https://www.afca.org.au/news/statistics/comparative-reports",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Complaints taken to the ombudsman against each financial firm, by product, issue and outcome, for every firm with four or more complaints.",
+      "publisher_type": "industry",
+      "updates": "Yearly, with part-year updates",
+      "cadence": "annual",
+      "grain": "Per firm",
+      "formats": "Dashboard",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Holds complaints since AFCA began in November 2018. The link is to AFCA's page that launches the Datacube."
+    },
+    {
+      "id": "auspaynet-fraud-statistics",
+      "name": "Payment fraud statistics",
+      "custodian": "Australian Payments Network",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "conduct",
+      "url": "https://www.auspaynet.com.au/resources/fraud-statistics",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Fraud on Australian cards and cheques by type, such as card-not-present, counterfeit and lost or stolen, with counts, values and the fraud rate against total spending.",
+      "publisher_type": "industry",
+      "updates": "Twice a year",
+      "cadence": "annual",
+      "grain": "National, by fraud type",
+      "formats": "Web pages, PDF tables",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The page for calendar 2025 was published on 5 November 2026. Supplied by financial institutions and card schemes. Payments that a scam victim authorised are not card fraud and are not counted here."
+    },
+    {
+      "id": "bccc-compliance-data",
+      "name": "Banking Code compliance data",
+      "custodian": "Banking Code Compliance Committee",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "conduct",
+      "url": "https://bankingcode.org.au/",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Breaches of the Banking Code of Practice that subscribing banks report about themselves, by code obligation and cause.",
+      "publisher_type": "industry",
+      "updates": "Every six months",
+      "cadence": "annual",
+      "grain": "Industry, with some bank-level figures",
+      "formats": "PDF",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The link is to the committee's home page. Its compliance statement reports sit under Reports and Guidance Notes."
+    },
+    {
+      "id": "auspaynet-bsb-directory",
+      "name": "BSB directory",
+      "custodian": "Australian Payments Network",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://auspaynet.com.au/BSBLinks",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [],
+      "key_required": null,
+      "checked": "2026-11-29",
+      "description": "Every Bank-State-Branch number with its institution, branch and address. The way to read the first six digits of an Australian account.",
+      "publisher_type": "industry",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per BSB",
+      "formats": "CSV, TXT, XLS",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "File addresses changed on 1 December 2025 and are now permanent. The files need no key. The search API needs registration."
+    },
+    {
+      "id": "auspaynet-becs-procedures",
+      "name": "BECS Procedures: the direct entry rule book",
+      "custodian": "Australian Payments Network",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "identifiers",
+      "url": "https://auspaynet.com.au/sites/default/files/2025-07/BECS%20Procedures%20-%20Version%20E071%20-%20Effective%201%20September%202025%20-%20Public.pdf",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The public rules for direct credits and direct debits between banks, the system that still carries most account-to-account payments.",
+      "publisher_type": "industry",
+      "updates": "As amended",
+      "cadence": "less-often",
+      "grain": "Per rule",
+      "formats": "PDF",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The link is to version E071, effective 1 September 2025. Check AusPayNet for later versions. The June 2030 end date for BECS was withdrawn in December 2025."
+    }
+  ]
+}

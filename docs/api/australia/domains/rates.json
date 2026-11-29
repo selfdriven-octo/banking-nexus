@@ -1,0 +1,213 @@
+{
+  "name": "banking.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "domain": {
+    "id": "rates",
+    "title": "Rates & products"
+  },
+  "count": 8,
+  "sources": [
+    {
+      "id": "rba-cash-rate",
+      "name": "Cash rate target",
+      "custodian": "Reserve Bank of Australia",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://www.rba.gov.au/statistics/cash-rate/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every change to the policy rate, with the interbank overnight cash rate published each day.",
+      "publisher_type": "central-bank",
+      "updates": "Daily; the target changes after board meetings",
+      "cadence": "monthly-or-faster",
+      "grain": "National",
+      "formats": "Web table, XLSX, CSV",
+      "licence": "RBA copyright notice",
+      "status": null,
+      "note": "The cash rate has its own section in the RBA's copyright notice, separate from other statistics."
+    },
+    {
+      "id": "rba-lenders-interest-rates",
+      "name": "Lenders' interest rates: Tables F4 to F7",
+      "custodian": "Reserve Bank of Australia",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://www.rba.gov.au/statistics/interest-rates/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Rates paid on outstanding and new housing and business loans, with advertised and paid deposit rates and indicator lending rates.",
+      "publisher_type": "central-bank",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "National, by loan type and borrower size",
+      "formats": "XLSX, CSV",
+      "licence": "RBA copyright notice",
+      "status": null,
+      "note": "Averages across lenders. No lender is named. For one lender's rates, use its product data."
+    },
+    {
+      "id": "rba-exchange-rates",
+      "name": "Exchange rates",
+      "custodian": "Reserve Bank of Australia",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://www.rba.gov.au/statistics/frequency/exchange-rates.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The Australian dollar against major currencies and the trade-weighted index, published after 4 pm each business day, with history.",
+      "publisher_type": "central-bank",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "grain": "Per currency",
+      "formats": "Web table, XLSX, CSV",
+      "licence": "RBA copyright notice",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "commbank-product-api",
+      "name": "CommBank product API",
+      "custodian": "Commonwealth Bank of Australia",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://www.commbank.com.au/developer/Documentation/specification/Products",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "CommBank's public product endpoint: deposit, card and loan products with their rates, fees, features and eligibility.",
+      "publisher_type": "provider",
+      "updates": "As products change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per product",
+      "formats": "JSON, with a Swagger specification",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The link is to CommBank's own specification of the endpoint. Base address: api.commbank.com.au/public/cds-au/v1/banking."
+    },
+    {
+      "id": "westpac-product-api",
+      "name": "Westpac Open Banking Product API",
+      "custodian": "Westpac Banking Corporation",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://www.westpac.com.au/about-westpac/innovation/open-banking/product-api/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Products that Westpac offers to the market, with features, rates, fees and conditions. The same address serves the other Westpac Group brands.",
+      "publisher_type": "provider",
+      "updates": "As products change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per product",
+      "formats": "JSON",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Base address: digital-api.westpac.com.au/cds-au/v1/banking."
+    },
+    {
+      "id": "anz-product-api",
+      "name": "ANZ product APIs",
+      "custodian": "Australia and New Zealand Banking Group",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://www.anz.com.au/support/legal/anz-apis/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "ANZ products offered openly to the market, as a list and as detail for one product. Public, with no authentication.",
+      "publisher_type": "provider",
+      "updates": "As products change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per product",
+      "formats": "JSON",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Base address: api.anz/cds-au/v1/banking."
+    },
+    {
+      "id": "nab-product-api",
+      "name": "NAB Open Banking product APIs",
+      "custodian": "National Australia Bank",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://developer.nab.com.au/ourapis",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "CDS"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "NAB's developer portal, which documents its open banking product APIs alongside the consumer data APIs that need accreditation.",
+      "publisher_type": "provider",
+      "updates": "As products change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per product",
+      "formats": "JSON",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Read NAB's current base address from the CDR Register."
+    },
+    {
+      "id": "asx-bbsw",
+      "name": "BBSW benchmark rates",
+      "custodian": "ASX Benchmarks",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "rates",
+      "url": "https://www.asx.com.au/content/asx/home/connectivity-and-data/information-services/benchmarks/benchmark-data.html",
+      "access": [
+        "Registered"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-29",
+      "description": "The bank bill swap rate, a reference rate for Australian floating-rate loans and securities.",
+      "publisher_type": "provider",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "grain": "Per tenor",
+      "formats": "Licensed data feed",
+      "licence": "Commercial licence",
+      "status": "not-open",
+      "note": "Administered under an ASIC benchmark administrator licence. Using the rates needs a licence from ASX."
+    }
+  ]
+}

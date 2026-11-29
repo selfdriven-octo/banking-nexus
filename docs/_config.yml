@@ -1,0 +1,16 @@
+title: "banking.nexus"
+description: "A Nexus for Intelligent Banking. A register of the open data on banking that already exists, starting with Australia."
+baseurl: ""
+url: "https://banking.nexus"
+defaults:
+  - scope:
+      path: "pages"
+      type: "pages"
+    values:
+      layout: default
+include:
+  - .well-known
+  - llms.txt
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag

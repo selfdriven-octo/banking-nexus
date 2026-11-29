@@ -1,0 +1,286 @@
+{
+  "name": "banking.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "domain": {
+    "id": "banks",
+    "title": "Banks & balance sheets"
+  },
+  "count": 11,
+  "sources": [
+    {
+      "id": "apra-adi-register",
+      "name": "Register of authorised deposit-taking institutions",
+      "custodian": "Australian Prudential Regulation Authority",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://www.apra.gov.au/register-of-authorised-deposit-taking-institutions",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every institution authorised to take deposits: Australian-owned banks, foreign subsidiaries and branches, and providers of purchased payment facilities.",
+      "publisher_type": "regulator",
+      "updates": "As licences change",
+      "cadence": "monthly-or-faster",
+      "grain": "Per institution",
+      "formats": "Web page",
+      "licence": "CC BY 3.0 AU",
+      "status": null,
+      "note": "A web list of names with no download. Matching a name to an ABN or LEI is left to the reader."
+    },
+    {
+      "id": "apra-monthly-adi-statistics",
+      "name": "Monthly ADI statistics",
+      "custodian": "Australian Prudential Regulation Authority",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://www.apra.gov.au/monthly-authorised-deposit-taking-institution-statistics",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Selected balance sheet items for each bank's domestic business, including loans and deposits by type.",
+      "publisher_type": "regulator",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per institution",
+      "formats": "XLSX",
+      "licence": "CC BY 3.0 AU",
+      "status": null,
+      "note": "Starts in July 2019. Earlier figures are in Monthly Banking Statistics, on different definitions."
+    },
+    {
+      "id": "apra-quarterly-adi-statistics",
+      "name": "Quarterly ADI statistics",
+      "custodian": "Australian Prudential Regulation Authority",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://www.apra.gov.au/quarterly-authorised-deposit-taking-institution-statistics",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Industry profit, capital, liquidity and asset quality, property lending and arrears, plus a centralised file of capital and liquidity ratios for each institution.",
+      "publisher_type": "regulator",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "Industry segment; per institution for capital and liquidity",
+      "formats": "XLSX",
+      "licence": "CC BY 3.0 AU",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "apra-points-of-presence",
+      "name": "ADI points of presence",
+      "custodian": "Australian Prudential Regulation Authority",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://www.apra.gov.au/authorised-deposit-taking-institutions-points-of-presence-statistics",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A listing of branches, other face-to-face outlets, ATMs and EFTPOS locations run by deposit-takers, by institution, channel and remoteness.",
+      "publisher_type": "regulator",
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "Per service point",
+      "formats": "XLSX",
+      "licence": "CC BY 3.0 AU",
+      "status": null,
+      "note": "Published each October. Leaves out online and mobile banking and ATMs not run by a deposit-taker."
+    },
+    {
+      "id": "rba-financial-aggregates",
+      "name": "Financial aggregates: Tables D1 to D3",
+      "custodian": "Reserve Bank of Australia",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://www.rba.gov.au/statistics/frequency/fin-agg/",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Growth and levels of credit to households and businesses, and of money and deposits, across all lenders.",
+      "publisher_type": "central-bank",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "National",
+      "formats": "XLSX, CSV",
+      "licence": "RBA copyright notice",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "rba-financial-stability-review",
+      "name": "Financial Stability Review",
+      "custodian": "Reserve Bank of Australia",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://www.rba.gov.au/publications/fsr/",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "The RBA's assessment of the resilience of banks, households and businesses, and of risks from outside the banking system.",
+      "publisher_type": "central-bank",
+      "updates": "Twice a year",
+      "cadence": "annual",
+      "grain": "National",
+      "formats": "HTML, PDF",
+      "licence": "RBA copyright notice",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "abs-lending-indicators",
+      "name": "Lending Indicators",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://www.abs.gov.au/statistics/economy/finance/lending-indicators/latest-release",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "New loan commitments for housing, personal and business finance: number, value and average loan size.",
+      "publisher_type": "government",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "State and territory",
+      "formats": "XLSX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "Monthly until September 2024, quarterly since the December quarter 2024."
+    },
+    {
+      "id": "asic-afs-licensees",
+      "name": "AFS licensee dataset",
+      "custodian": "Australian Securities and Investments Commission",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://data.gov.au/data/dataset/asic-afs-licensee",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every Australian financial services licensee with its licence number, status, dates and conditions.",
+      "publisher_type": "regulator",
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per licensee",
+      "formats": "CSV, TSV, XLSX",
+      "licence": "CC BY 3.0 AU",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "asic-credit-licensees",
+      "name": "Credit licensee dataset",
+      "custodian": "Australian Securities and Investments Commission",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://data.gov.au/data/dataset/asic-credit-licensee",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "CKAN"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Every credit licensee with its licence number, status, dates and authorisations. A companion dataset lists credit representatives.",
+      "publisher_type": "regulator",
+      "updates": "Weekly",
+      "cadence": "monthly-or-faster",
+      "grain": "Per licensee",
+      "formats": "CSV",
+      "licence": "CC BY 3.0 AU",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "austrac-remittance-register",
+      "name": "Remittance and virtual asset provider registers",
+      "custodian": "AUSTRAC",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://www.austrac.gov.au/remittance-sector-register-and-remittance-registration-actions",
+      "access": [
+        "Dashboard"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Registered remittance providers and virtual asset service providers, with any conditions, and lists of registrations refused, suspended or cancelled.",
+      "publisher_type": "regulator",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "grain": "Per provider",
+      "formats": "Search page, PDF",
+      "licence": "See publisher terms",
+      "status": "not-open",
+      "note": "Search only. Results stop at 200 records and there is no bulk download."
+    },
+    {
+      "id": "imf-financial-access-survey",
+      "name": "Financial Access Survey",
+      "custodian": "International Monetary Fund",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "banks",
+      "url": "https://data.imf.org/en/datasets/IMF.STA:FAS",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Counts reported by regulators: branches, ATMs, deposit and loan accounts, and mobile and internet banking, set against population.",
+      "publisher_type": "international",
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "National",
+      "formats": "Portal download, SDMX API",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "The round with data to 2025 was released on 30 October 2026."
+    }
+  ]
+}

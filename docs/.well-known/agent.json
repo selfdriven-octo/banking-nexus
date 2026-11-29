@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "name": "banking.nexus",
+  "description": "A Nexus for Intelligent Banking. A read-only register of open data sources on banking, payments and open banking, starting with Australia (64 sources from central bank, regulator, government, industry, provider and international publishers).",
+  "url": "https://banking.nexus/",
+  "version": "1.0.0",
+  "provider": {
+    "name": "banking.nexus",
+    "url": "https://banking.nexus/",
+    "companion_of": "https://dsociety.io/"
+  },
+  "documentation_url": "https://banking.nexus/agents/",
+  "identity": {
+    "type": "KERI",
+    "aid": "<being-autonomic-identifier>",
+    "note": "Placeholder until an autonomic identifier is provisioned for banking.nexus."
+  },
+  "capabilities": {
+    "read_only": true,
+    "authentication": "none",
+    "streaming": false,
+    "formats": [
+      "application/json",
+      "text/plain"
+    ]
+  },
+  "interfaces": [
+    {
+      "id": "api-index",
+      "type": "http-json",
+      "method": "GET",
+      "url": "https://banking.nexus/api/index.json",
+      "description": "Entry point listing editions and every endpoint."
+    },
+    {
+      "id": "llms-txt",
+      "type": "text",
+      "method": "GET",
+      "url": "https://banking.nexus/llms.txt",
+      "description": "Plain-language guide for language models."
+    }
+  ],
+  "skills": [
+    {
+      "id": "list-sources",
+      "name": "List sources",
+      "description": "Every source in an edition.",
+      "endpoint": "https://banking.nexus/api/australia/sources.json",
+      "examples": [
+        "What open data does Australia publish about banking and payments?"
+      ]
+    },
+    {
+      "id": "by-publisher-type",
+      "name": "Sources by publisher type",
+      "description": "Sources from one kind of publisher. International covers cross-border bodies whose data includes the country.",
+      "endpoint": "https://banking.nexus/api/australia/publishers/{publisher_type}.json",
+      "parameters": {
+        "publisher_type": [
+          "central-bank",
+          "regulator",
+          "government",
+          "industry",
+          "provider",
+          "international"
+        ]
+      },
+      "examples": [
+        "What do Australian regulators publish about complaints and breaches at banks?"
+      ]
+    },
+    {
+      "id": "by-domain",
+      "name": "Sources by domain",
+      "description": "Sources for one of the six domains.",
+      "endpoint": "https://banking.nexus/api/australia/domains/{domain}.json",
+      "parameters": {
+        "domain": [
+          "open-banking",
+          "payments",
+          "rates",
+          "banks",
+          "conduct",
+          "identifiers"
+        ]
+      },
+      "examples": [
+        "Which Australian sources cover card, NPP and direct entry payment volumes?"
+      ]
+    },
+    {
+      "id": "apis-only",
+      "name": "Machine APIs",
+      "description": "Only sources that expose an API, with standards and key requirements.",
+      "endpoint": "https://banking.nexus/api/australia/apis.json",
+      "examples": [
+        "Which Australian open banking data can I query by API without a key?"
+      ]
+    }
+  ],
+  "usage_policy": {
+    "cite": "Cite the custodian and link to the source url, not banking.nexus, when presenting data.",
+    "freshness": "Each record carries a checked date and a status. Treat checked = null as unverified, status = not-open as closed to reuse, and status = stale or ended as a lapsed series.",
+    "licences": "Licences are set per source by each publisher. The licence field is a reading of the publisher's page; check the source before reuse.",
+    "consumer_data": "Only public sources are listed. Customer account and transaction data moves under the Consumer Data Right with consent and accreditation, and is not reachable through this register.",
+    "scope": "banking.nexus is independent and not affiliated with any publisher, bank or regulator listed. It points to data; it holds none. Nothing in it is financial advice."
+  },
+  "updated": "2026-11-29"
+}

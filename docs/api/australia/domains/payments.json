@@ -1,0 +1,236 @@
+{
+  "name": "banking.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-29",
+  "domain": {
+    "id": "payments",
+    "title": "Payments & transactions"
+  },
+  "count": 9,
+  "sources": [
+    {
+      "id": "rba-payments-data",
+      "name": "Payments data: Tables C1 to C7",
+      "custodian": "Reserve Bank of Australia",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.rba.gov.au/payments-and-infrastructure/resources/payments-data.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Number and value of card, ATM, cheque, direct entry and New Payments Platform transactions, reported by banks and payment providers, with average merchant fees and real-time gross settlement.",
+      "publisher_type": "central-bank",
+      "updates": "Monthly; merchant fees quarterly",
+      "cadence": "monthly-or-faster",
+      "grain": "National, by payment method",
+      "formats": "XLSX, CSV",
+      "licence": "RBA copyright notice",
+      "status": null,
+      "note": "The main official record of transactions in aggregate. Original and seasonally adjusted series."
+    },
+    {
+      "id": "card-fee-disclosures",
+      "name": "Card fee disclosures by networks and acquirers",
+      "custodian": "Card networks and large acquirers",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.rba.gov.au/payments-and-infrastructure/review-of-retail-payments-regulation/2026-03/conclusions-paper/transparency-of-wholesale-fees.html",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Designated card networks must publish their aggregate interchange and scheme fees each quarter. Acquirers that process more than $10 billion a year must publish merchant service fees by card type and merchant size.",
+      "publisher_type": "provider",
+      "updates": "Quarterly, from October 2026",
+      "cadence": "quarterly",
+      "grain": "Per network and per acquirer",
+      "formats": "Set by each publisher",
+      "licence": "Per publisher",
+      "status": null,
+      "note": "First publications were due by 30 October 2026 for the September quarter. Each firm publishes on its own site and there is no combined file. The link is to the RBA's statement of the requirement."
+    },
+    {
+      "id": "rba-consumer-payments-survey",
+      "name": "Consumer Payments Survey and Explorer",
+      "custodian": "Reserve Bank of Australia",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.rba.gov.au/payments-and-infrastructure/consumer-payments-explorer",
+      "access": [
+        "Dashboard",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A week-long payments diary kept by about 1,000 people, covering cash, cards and other methods by demographic group, payment size and purpose. An interactive explorer comes with the complete data to download.",
+      "publisher_type": "central-bank",
+      "updates": "Every three years",
+      "cadence": "less-often",
+      "grain": "National, by demographic group",
+      "formats": "Interactive tool, data file",
+      "licence": "RBA copyright notice",
+      "status": null,
+      "note": "The seventh survey ran from October to December 2025. Articles on its results were published in April and May 2026."
+    },
+    {
+      "id": "abs-household-spending",
+      "name": "Monthly Household Spending Indicator",
+      "custodian": "Australian Bureau of Statistics",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.abs.gov.au/statistics/economy/finance/monthly-household-spending-indicator/latest-release",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Household spending by category and state, built from card transaction data supplied by banks, supermarket scanner data and new vehicle sales.",
+      "publisher_type": "government",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "State and territory, by spending category",
+      "formats": "XLSX, SDMX",
+      "licence": "CC BY 4.0",
+      "status": null,
+      "note": "The official series closest to raw bank transactions. It replaced Retail Trade, which ended in July 2025. Cash, BPAY and direct transfers are not captured."
+    },
+    {
+      "id": "auspaynet-device-statistics",
+      "name": "Device statistics",
+      "custodian": "Australian Payments Network",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.auspaynet.com.au/resources/device-statistics",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Counts of ATMs and point-of-sale terminals in Australia.",
+      "publisher_type": "industry",
+      "updates": "Quarterly",
+      "cadence": "quarterly",
+      "grain": "National",
+      "formats": "Web tables",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "Shown by quarter, with no file to download."
+    },
+    {
+      "id": "ap-plus-roadmap",
+      "name": "AP+ roadmap and NPP updates",
+      "custodian": "Australian Payments Plus",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.auspayplus.com.au/ap-roadmap",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Plans and headline figures for the New Payments Platform, PayID, PayTo and Confirmation of Payee, from the company that runs them.",
+      "publisher_type": "industry",
+      "updates": "Roadmap revised about yearly",
+      "cadence": "annual",
+      "grain": "National",
+      "formats": "Web pages, PDF",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": "AP+ publishes no regular dataset. Monthly NPP counts and values are in the RBA's Table C6.1."
+    },
+    {
+      "id": "bis-red-book",
+      "name": "Red Book statistics: payments and market infrastructures",
+      "custodian": "Bank for International Settlements",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.bis.org/statistics/payment_stats.htm",
+      "access": [
+        "Download",
+        "API"
+      ],
+      "standards": [
+        "SDMX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Comparable figures on cashless payments, cash, cards, terminals and payment systems for 27 jurisdictions, including Australia.",
+      "publisher_type": "international",
+      "updates": "Annual",
+      "cadence": "annual",
+      "grain": "National",
+      "formats": "CSV, SDMX",
+      "licence": "See publisher terms",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "world-bank-global-findex",
+      "name": "Global Findex Database",
+      "custodian": "World Bank",
+      "jurisdiction": "international",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.worldbank.org/en/publication/globalfindex/download-data",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "Survey measures of account ownership, digital payments, saving and borrowing, with country tables and individual-level data for Australia.",
+      "publisher_type": "international",
+      "updates": "Every three years",
+      "cadence": "less-often",
+      "grain": "National, with individual-level microdata",
+      "formats": "XLSX, CSV, Stata",
+      "licence": "CC BY (World Bank terms)",
+      "status": null,
+      "note": "The 2025 edition reports surveys run in 2024."
+    },
+    {
+      "id": "commbank-household-spending-insights",
+      "name": "CommBank Household Spending Insights",
+      "custodian": "Commonwealth Bank of Australia",
+      "jurisdiction": "national",
+      "located_in": null,
+      "domain": "payments",
+      "url": "https://www.commbank.com.au/hsi",
+      "access": [
+        "Report"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-29",
+      "description": "A monthly spending index across 12 categories, built from the de-identified payments of about 7 million customers.",
+      "publisher_type": "provider",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "grain": "National and state, by spending category",
+      "formats": "Report (PDF)",
+      "licence": "Not open-licensed",
+      "status": "not-open",
+      "note": "Shows what a bank can see in its own transactions. The index is published as a report and the underlying data is not released."
+    }
+  ]
+}

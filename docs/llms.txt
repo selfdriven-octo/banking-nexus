@@ -1,0 +1,36 @@
+# banking.nexus
+
+> A Nexus for Intelligent Banking. An independent, read-only register of open data sources on banking: open banking, payments and transactions, rates, institutions, conduct and identifiers. First edition: Australia, 64 sources, compiled 2026-11-29.
+
+Use the JSON endpoints below rather than scraping the HTML. Cite each source's custodian and url. Records with "status": "not-open" describe data that is closed to reuse; "stale" or "ended" describe series that have lapsed. Records with "checked": null are unverified. Licences vary per source. Every source listed is public: no customer account or transaction data is reachable through this register.
+
+## Machine interface
+
+- [API index](https://banking.nexus/api/index.json): every edition and endpoint
+- [Agent card](https://banking.nexus/.well-known/agent.json): capabilities, skills and usage policy
+- [All Australian sources](https://banking.nexus/api/australia/sources.json)
+- [Australian sources with an API](https://banking.nexus/api/australia/apis.json)
+
+## By publisher type
+
+- [Central bank](https://banking.nexus/api/australia/publishers/central-bank.json)
+- [Regulators](https://banking.nexus/api/australia/publishers/regulator.json)
+- [Government](https://banking.nexus/api/australia/publishers/government.json)
+- [Industry bodies](https://banking.nexus/api/australia/publishers/industry.json)
+- [Providers](https://banking.nexus/api/australia/publishers/provider.json)
+- [International](https://banking.nexus/api/australia/publishers/international.json)
+
+## By domain
+
+- [Open banking](https://banking.nexus/api/australia/domains/open-banking.json): Open banking in Australia is the Consumer Data Right. Its rules, standards, registers and product data are public. A customer's own accounts and transactions move only with their consent, to accredited recipients.
+- [Payments & transactions](https://banking.nexus/api/australia/domains/payments.json): Nobody publishes individual transactions. What exists is aggregates: counts and values by payment method each month, fees each quarter, and spending indicators that the ABS and banks build from card data.
+- [Rates & products](https://banking.nexus/api/australia/domains/rates.json): The RBA publishes the cash rate, average lending and deposit rates and daily exchange rates. Since open banking, each bank also publishes its own products, rates and fees through an API. This register lists the four largest.
+- [Banks & balance sheets](https://banking.nexus/api/australia/domains/banks.json): APRA licenses deposit-takers and publishes their balance sheets, some of it bank by bank. ASIC and AUSTRAC keep the registers of lenders, remitters and virtual asset providers. The RBA and the ABS add credit across the whole system.
+- [Conduct & crime](https://banking.nexus/api/australia/domains/conduct.json): This domain changed most in the past year. ASIC now publishes complaints firm by firm and self-reported breaches by industry, alongside the ombudsman's data. Scam and fraud figures come from separate collections that do not join.
+- [Identifiers & platforms](https://banking.nexus/api/australia/domains/identifiers.json): Codes, message standards, APIs and catalogues. Most carry no banking measures of their own. They are how an account, a business or a bank in one source is matched to the same thing in another.
+
+## For people
+
+- [Home: all editions](https://banking.nexus/)
+- [Australia edition](https://banking.nexus/australia/)
+- [Agent interface guide](https://banking.nexus/agents/)
